@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Zen Counter",
+  "description": "A minimalistic, reactive counter app with haptic feedback checkpoints and AI-powered number suggestions.",
+  "requestFramePermissions": []
+}
